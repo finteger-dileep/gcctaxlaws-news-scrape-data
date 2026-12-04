@@ -7655,5 +7655,55 @@
     "matchedKeywords": [
       "customs"
     ]
+  },
+  {
+    "id": "e773b3b5c7593c39",
+    "title": "UAE weekend guide: Where to watch fireworks and drone shows in Abu Dhabi and Dubai",
+    "description": "Catch fireworks, DSF drone shows, Global Village displays and F1 celebrations across UAE",
+    "thumbnail": "https://assets.wam.ae/resource/uxe09dpa1ka0xuspo.jpg",
+    "link": "https://gulfnews.com/uae/dubai/uae-weekend-guide-where-to-watch-fireworks-and-drone-shows-in-abu-dhabi-and-dubai-1.500770881",
+    "pubDate": "2026-12-04T04:39:45.853000+00:00",
+    "scrapedAt": "2026-12-04T12:37:15.198083+00:00",
+    "source": "https://gulfnews.com/",
+    "sourceType": "media",
+    "sourceCountry": "AE",
+    "country": "United Arab Emirates",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "primaryCountry": "United Arab Emirates",
+    "isMultiCountry": false,
+    "category": "Dubai",
+    "jurisdictions": [
+      "AE"
+    ],
+    "matchedKeywords": [
+      "guide"
+    ]
+  },
+  {
+    "id": "16de073a55d85307",
+    "title": "UAE President launches National Document on the Narrative of the Union to preserve country’s founding history",
+    "description": "UAE President His Highness Sheikh Mohamed bin Zayed Al Nahyan has launched the National Document on the Narrative of the Union, establishing an official historical framework to preserve the country’s founding story and guide how it is communicated to future generations through education, media and cultural institutions. Signed on December 3, 2026, during celebrations marking […]",
+    "thumbnail": "https://economymiddleeast.com/wp-content/uploads/2026/12/UAE-Union-1-1.jpeg",
+    "link": "https://economymiddleeast.com/news/uae-president-launches-national-document-on-the-narrative-of-the-union-to-preserve-countrys-founding-history/",
+    "pubDate": "2026-12-04T05:44:25+00:00",
+    "scrapedAt": "2026-12-04T12:37:15.218111+00:00",
+    "source": "https://economymiddleeast.com/latest-news/",
+    "sourceType": "media",
+    "sourceCountry": "AE",
+    "country": "United Arab Emirates",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "primaryCountry": "United Arab Emirates",
+    "isMultiCountry": false,
+    "category": "Abu Dhabi, Dubai, Ras Al Khaimah",
+    "jurisdictions": [
+      "AE"
+    ],
+    "matchedKeywords": [
+      "guide"
+    ]
   }
 ]
