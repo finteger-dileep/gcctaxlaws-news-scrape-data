@@ -7576,5 +7576,30 @@
     "matchedKeywords": [
       "customs"
     ]
+  },
+  {
+    "id": "61cec90ab4c4ade2",
+    "title": "Zero-second baggage checks: Dubai Customs plans gate-free inspections at airport",
+    "description": "The AI-powered system aims for zero-second inspections and would be a world first",
+    "thumbnail": "https://media.assettype.com/gulfnews/2026-12-09/y9h2fzj8/WhatsApp-Image-2026-12-09-at-12.14.16-PM-1.jpeg",
+    "link": "https://gulfnews.com/uae/dubai/zero-second-baggage-checks-dubai-customs-plans-gate-free-inspections-at-airport-1.500776758",
+    "pubDate": "2026-12-09T08:20:44.459000+00:00",
+    "scrapedAt": "2026-12-09T09:12:01.731034+00:00",
+    "source": "https://gulfnews.com/",
+    "sourceType": "media",
+    "sourceCountry": "AE",
+    "country": "United Arab Emirates",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "primaryCountry": "United Arab Emirates",
+    "isMultiCountry": false,
+    "category": "Dubai",
+    "jurisdictions": [
+      "AE"
+    ],
+    "matchedKeywords": [
+      "customs"
+    ]
   }
 ]
