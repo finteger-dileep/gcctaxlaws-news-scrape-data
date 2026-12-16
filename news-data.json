@@ -55,56 +55,6 @@
     ]
   },
   {
-    "id": "4677f4b5a19189c9",
-    "title": "Qatar Customs, Canada Border Services Agency discuss ways to enhance cooperation",
-    "description": "Doha, Qatar: Assistant Chairman of the General Authority of Customs for Customs Affairs, HE Talal Abdullah Al-Sheebi received the Non-Resident Liaison Officer to...",
-    "thumbnail": "https://thepeninsulaqatar.com/get/image/20260917_1789648416-507-thumb_small_190.JPG?1789648416",
-    "link": "https://thepeninsulaqatar.com/article/17/09/2026/qatar-customs-canada-border-services-agency-discuss-ways-to-enhance-cooperation",
-    "pubDate": "2026-09-17T00:00:00+00:00",
-    "scrapedAt": "2026-09-17T21:04:02.810991+00:00",
-    "source": "https://thepeninsulaqatar.com/news/search",
-    "sourceType": "media",
-    "sourceCountry": "QA",
-    "country": "Qatar",
-    "countries": [
-      "Qatar"
-    ],
-    "primaryCountry": "Qatar",
-    "isMultiCountry": false,
-    "category": "",
-    "jurisdictions": [
-      "QA"
-    ],
-    "matchedKeywords": [
-      "customs"
-    ]
-  },
-  {
-    "id": "620b31bafd36ce35",
-    "title": "Customs tariff raised on chicken, some vegetables in Qatar: Official Gazette",
-    "description": "Doha, Qatar: The customs tariff rate on certain selected items has been increased under Amiri Decree No 45 of 2026, according to a...",
-    "thumbnail": "https://thepeninsulaqatar.com/get/image/20200707_1594112204-255251-thumb_small_190.jpg?1635250003",
-    "link": "https://thepeninsulaqatar.com/article/17/09/2026/customs-duty-raised-on-chicken-some-vegetables-in-qatar-official-gazette",
-    "pubDate": "2026-09-17T00:00:00+00:00",
-    "scrapedAt": "2026-09-17T21:04:02.810991+00:00",
-    "source": "https://thepeninsulaqatar.com/news/search",
-    "sourceType": "media",
-    "sourceCountry": "QA",
-    "country": "Qatar",
-    "countries": [
-      "Qatar"
-    ],
-    "primaryCountry": "Qatar",
-    "isMultiCountry": false,
-    "category": "",
-    "jurisdictions": [
-      "QA"
-    ],
-    "matchedKeywords": [
-      "customs"
-    ]
-  },
-  {
     "id": "ca65aacff11c547a",
     "title": "Dubai Customs launches 2026–2030 strategy with 26 initiatives across six pillars to boost trade competitiveness",
     "description": "Dubai Customs has launched its Strategic Plan 2026–2030, setting out 26 initiatives designed to strengthen Dubai’s competitiveness, support trade and investment growth and expand the authority’s role from facilitating trade to acting as a broader economic enabler. Launched under the theme “Enabling Trusted Trade… Enabling the Economy,” the five-year strategy comprises six strategic objectives, 10 […]",
@@ -7623,6 +7573,31 @@
     "primaryCountry": "United Arab Emirates",
     "isMultiCountry": false,
     "category": "Travel",
+    "jurisdictions": [
+      "AE"
+    ],
+    "matchedKeywords": [
+      "customs"
+    ]
+  },
+  {
+    "id": "9d1d0bf5e56bd507",
+    "title": "Ajman Department of Port and Customs showcases AI, customs innovations at JIFEX 2026 in Jordan",
+    "description": "AQABA, 16th December, 2026 (WAM) -- Ajman Department of Port and Customs showcased its use of artificial intelligence (AI) and customs innovations to improve services and enhance port competitiveness at JIFEX 2026, the International Conference and Exhibition for Shipping, Customs Clearance and Logistics, which concludes today in Aqaba, Jordan.Sheikh Dr. Mohammed bin Abdullah Al Nuaimi, Chairman of Ajman Department of Port and Customs, is leading the department’s delegation to exchange expertise, explore best practices and showcase its initiatives.Speaking during a panel discussion, Sheikh Dr. Mohammed said ports had evolved beyond gateways for the movement of goods to become key drivers of economic growth, investment and national competitiveness.He noted that their performance increasingly depended not only on infrastructure but also on service efficiency, procedural flexibility and technological capabilities, identifying three key pillars for their future: readiness and resilience, smart transformation, and sustainability.He highlighted several departmental initiatives, including the “Suhail” smart assistant, which facilitates access to information and services; the smart Harmonised System (HS) code tool, which improves the accuracy of customs classification; and a remote customs inspection service that enables customers to monitor inspections of their goods via video calls while maintaining customs oversight and security.Sheikh Dr. Mohammed said the success of digital transformation should be measured by its impact on service quality and economic competitiveness rather than the number of systems implemented.He noted that the challenge in the next phase lies in leveraging technology effectively, investing in human talent and balancing trade facilitation with security and sustainability requirements.He also commended Jordan’s ports sector and the conference organisers for bringing together industry leaders and decision-makers.The conference addressed regional challenges and their impact on supply chains, while exploring opportunities for investment and cooperation to strengthen logistics services.The department’s delegation also toured the accompanying exhibition, featuring shipping and logistics companies, customs clearance service providers and customs authorities.",
+    "thumbnail": "https://assets.wam.ae/resource/qhw09qbs1ka0siipo.jpeg",
+    "link": "https://www.wam.ae/en/article/c3s4ec2-ajman-department-port-and-customs-showcases-ai",
+    "pubDate": "2026-12-16T10:18:02+04:00",
+    "scrapedAt": "2026-12-16T08:23:54.539590+00:00",
+    "source": "https://www.wam.ae/en/rss/feed/g50l4i8lmg?slug=rss-economy&vsCode=avs-002-1jc72emk1y2i&type=rss",
+    "sourceType": "media",
+    "sourceCountry": "AE",
+    "country": "United Arab Emirates",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "primaryCountry": "United Arab Emirates",
+    "isMultiCountry": false,
+    "category": "Economy",
     "jurisdictions": [
       "AE"
     ],
