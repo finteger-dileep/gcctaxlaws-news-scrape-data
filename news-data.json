@@ -925,31 +925,6 @@
     ]
   },
   {
-    "id": "511dec36d36964f0",
-    "title": "Duba Port Customs Foils Attempt to Smuggle More Than 56k Captagon Pills",
-    "description": "Duba Port Customs has successfully foiled an attempt to smuggle 56,680 Captagon amphetamine pills, which were found hidden in a truck arriving",
-    "thumbnail": "https://zatca.gov.sa/ar/MediaCenter/News/PublishingImages/Press.webp",
-    "link": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Smuggle-Attempt-in-Diba'a-56k-Ciptagon.aspx",
-    "pubDate": "2026-09-18T00:00:00+00:00",
-    "scrapedAt": "2026-09-28T23:01:51.540060+00:00",
-    "source": "https://zatca.gov.sa/en/MediaCenter/News/Pages/default.aspx",
-    "sourceType": "official",
-    "sourceCountry": "SA",
-    "country": "Saudi Arabia",
-    "countries": [
-      "Saudi Arabia"
-    ],
-    "primaryCountry": "Saudi Arabia",
-    "isMultiCountry": false,
-    "category": "",
-    "jurisdictions": [
-      "SA"
-    ],
-    "matchedKeywords": [
-      "customs"
-    ]
-  },
-  {
     "id": "2fa25713a73978b1",
     "title": "Ajman sets unified AI framework to guide government adoption",
     "description": "Ajman approved on Monday its first Artificial Intelligence Conceptual Reference for government entities, marking a step towards standardizing AI concepts and terminology and establishing a unified foundation for the adoption of artificial intelligence across the emirate’s government. Sheikh Humaid bin Ammar Al Nuaimi, Member of the Ajman Executive Council and Leader of the Ajman Artificial […]",
@@ -7563,6 +7538,31 @@
     "link": "https://www.wam.ae/en/article/c3s4ec2-ajman-department-port-and-customs-showcases-ai",
     "pubDate": "2026-12-16T10:18:02+04:00",
     "scrapedAt": "2026-12-16T08:23:54.539590+00:00",
+    "source": "https://www.wam.ae/en/rss/feed/g50l4i8lmg?slug=rss-economy&vsCode=avs-002-1jc72emk1y2i&type=rss",
+    "sourceType": "media",
+    "sourceCountry": "AE",
+    "country": "United Arab Emirates",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "primaryCountry": "United Arab Emirates",
+    "isMultiCountry": false,
+    "category": "Economy",
+    "jurisdictions": [
+      "AE"
+    ],
+    "matchedKeywords": [
+      "customs"
+    ]
+  },
+  {
+    "id": "88d9c6d54f3efcdf",
+    "title": "DUBAI REEF deploys 15,000 reef modules to enhance marine biodiversity",
+    "description": "DUBAI, 16th December, 2026 (WAM) -- DUBAI REEF, one of the world's largest purpose-built reef developments, has announced significant progress in enhancing Dubai's marine ecosystems, with the deployment of 15,000 reef modules out of the targeted 20,000.Upon completion, the modules will form an extensive network of marine habitats spanning 600 square kilometres of Dubai's waters, enhancing marine biodiversity and sustainability.The reef modules feature four designs suited to Dubai's predominantly soft-sediment seabed, providing hard, stable surfaces for marine organisms to colonise and grow. They also offer shelter and potential breeding grounds for various marine species, supporting the development of more resilient, diverse and complex marine ecosystems.Yousuf Lootah, CEO of Corporate Strategy and Performance at the Dubai Department of Economy and Tourism (DET) and head of the DUBAI REEF initiative, said the progress reflects Dubai's commitment to protecting its marine environment and enhancing its sustainability through a collaborative approach to marine conservation.He added that cooperation between government entities, private sector partners and technical specialists contributes to enhancing marine biodiversity and ecosystem resilience, in line with the Dubai Economic Agenda (D33), which aims to consolidate Dubai's position among the world's most liveable and sustainable cities.Ecological monitoring across deployment sites has recorded various fish species, including snappers, orange-spotted grouper, orange-spotted trevally, doublebar seabream and pearly goatfish, alongside less commonly sighted reef-associated species such as scrawled filefish.Surveys at one deployment site identified 25 fish species, indicating the developing habitats' potential to support diverse marine life.Monitoring also recorded extensive colonisation of reef modules by marine invertebrates, including sponges, barnacles, ascidians, hydroids and bivalves such as oysters.Some modules have become almost entirely colonised within just 10 months, contributing to the development of more complex marine communities and providing microhabitats for smaller species.Sightings of globally threatened species, including the coach whipray, further indicate the suitability of the reef modules as habitats for diverse marine species.Ahead of the initiative's scheduled completion in 2027, ecological monitoring continues to assess habitat development, marine biodiversity and ecological interactions across deployment sites and surrounding areas.While purpose-built reefs typically require several years to reach ecological maturity, the modules have been engineered to remain in place for more than 100 years, providing long-term foundations for marine habitat development and conservation in Dubai's waters.DUBAI REEF was launched by H.H. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai, Deputy Prime Minister, Minister of Defence and Chairman of The Executive Council of Dubai, under the Dubai Can sustainability initiative.The initiative represents a model of public-private partnership in advancing sustainability objectives, enhancing marine biodiversity and strengthening ecosystem resilience.Its strategic partners include DET, Dubai Environment and Climate Change Authority (DECCA), Dubai Chambers, DP World, Emirates, Nakheel, a member of Dubai Holding Real Estate, Ports, Customs and Free Zone Corporation (PCFC), and Shamal Holding.",
+    "thumbnail": "https://assets.wam.ae/resource/9fd09q1h1ka177mpo.jpg",
+    "link": "https://www.wam.ae/en/article/c3s4eqw-dubai-reef-deploys-15000-reef-modules-enhance",
+    "pubDate": "2026-12-16T15:33:33+04:00",
+    "scrapedAt": "2026-12-16T23:50:33.920001+00:00",
     "source": "https://www.wam.ae/en/rss/feed/g50l4i8lmg?slug=rss-economy&vsCode=avs-002-1jc72emk1y2i&type=rss",
     "sourceType": "media",
     "sourceCountry": "AE",
