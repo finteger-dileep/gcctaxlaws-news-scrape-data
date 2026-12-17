@@ -7579,5 +7579,31 @@
     "matchedKeywords": [
       "customs"
     ]
+  },
+  {
+    "id": "67e54be505b8683f",
+    "title": "Dubai landlord seeks tenants’ tax details, warns of possible Ejari delays",
+    "description": "Residents given until December 20 to submit declarations as part of e-invoicing prep",
+    "thumbnail": "https://media.assettype.com/gulfnews/2024-11-17/8stcwx3q/Discoverygardens_resources1_16a085266eb_original_ratio.jpg",
+    "link": "https://gulfnews.com/business/tax-news/dubai-landlord-seeks-tenants-tax-details-warns-of-possible-ejari-delays-1.500786219",
+    "pubDate": "2026-12-17T00:30:00+00:00",
+    "scrapedAt": "2026-12-17T04:23:42.361356+00:00",
+    "source": "https://gulfnews.com/",
+    "sourceType": "media",
+    "sourceCountry": "AE",
+    "country": "United Arab Emirates",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "primaryCountry": "United Arab Emirates",
+    "isMultiCountry": false,
+    "category": "Tax News",
+    "jurisdictions": [
+      "AE"
+    ],
+    "matchedKeywords": [
+      "e-invoicing",
+      "e invoicing"
+    ]
   }
 ]
