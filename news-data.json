@@ -80,32 +80,6 @@
     ]
   },
   {
-    "id": "5b8cbdfb214c91e7",
-    "title": "Tax Conference 2026 Highlights the Latest Developments and Changes in the Tax System",
-    "description": "The third edition of the \"Tax Conference 2026\" reviewed the latest developments and rapid changes in local and international tax systems, amid wide participation from international experts, government representatives, the tax and financial sectors, as well as legal and accounting experts. The conference witnessed the launch of the 'Rafid' electronic tax system alongside the issuance of the first electronic tax invoice. This milestone marks a significant step toward developing the tax system in the Sultanate of Oman, enhancing tax compliance, raising transparency in commercial transactions, and improving the efficiency of tax procedures. This is alongside supporting digital transformation and fostering a more efficient and reliable business environment. The conference highlighted several key themes, most notably: updates on the application of the Top-up Tax Law on Constituent Entities of Multinational Groups, alongside the challenges associated with international taxation. Discussions also centered on digital transformation and modern technologies, including the deployment of artificial intelligence to facilitate tax procedures and support compliance. Furthermore, the event emphasized enhancing partnership and awareness by building a close, effective relationship between the Tax Authority, business sectors, and tax agents to ensure a thorough understanding of tax requirements.",
-    "thumbnail": "https://tms.taxoman.gov.om/portal/documents/20126/50b039d1-e029-2f1c-b6e0-e2b77ec1a0e4",
-    "link": "https://tms.taxoman.gov.om/portal/web/taxportal/-/tax-conference-2026-highlights-the-latest-developments-and-changes-in-the-tax-system",
-    "pubDate": "2026-09-21T00:00:00+00:00",
-    "scrapedAt": "2026-09-21T21:48:17.035256+00:00",
-    "source": "https://tms.taxoman.gov.om/portal/news",
-    "sourceType": "official",
-    "sourceCountry": "OM",
-    "country": "Oman",
-    "countries": [
-      "Oman"
-    ],
-    "primaryCountry": "Oman",
-    "isMultiCountry": false,
-    "category": "News",
-    "jurisdictions": [
-      "OM"
-    ],
-    "matchedKeywords": [
-      "top-up tax",
-      "top up tax"
-    ]
-  },
-  {
     "id": "105947c159636ac5",
     "title": "UAE corporate tax risk can begin with one ordinary business decision",
     "description": "Transfer pricing begins with who does the work, signs the deal and carries the risk",
@@ -176,57 +150,6 @@
     "category": "Dubai",
     "jurisdictions": [
       "AE"
-    ],
-    "matchedKeywords": [
-      "guide"
-    ]
-  },
-  {
-    "id": "2ca3d9c0463c1515",
-    "title": "The university student’s guide to pretending you understand the lecture",
-    "description": "Because sometimes “I understand” is less of a statement and more of a survival technique",
-    "thumbnail": "https://media.assettype.com/gulfnews/2026-09-17/v59ofqyc/shutterstock2471393597.jpg",
-    "link": "https://gulfnews.com/lifestyle/the-university-students-guide-to-pretending-you-understand-the-lecture-1.500678133",
-    "pubDate": "2026-09-21T03:00:00+00:00",
-    "scrapedAt": "2026-09-21T21:48:17.257415+00:00",
-    "source": "https://gulfnews.com/",
-    "sourceType": "media",
-    "sourceCountry": "AE",
-    "country": "United Arab Emirates",
-    "countries": [
-      "United Arab Emirates",
-      "Middle East"
-    ],
-    "primaryCountry": "United Arab Emirates",
-    "isMultiCountry": true,
-    "category": "Lifestyle",
-    "jurisdictions": [
-      "AE"
-    ],
-    "matchedKeywords": [
-      "guide"
-    ]
-  },
-  {
-    "id": "3a8a7e36ff92e26d",
-    "title": "MICHELIN Guide unveils 25-hotel selection in Qatar, including 11 MICHELIN Key hotels",
-    "description": "Doha, Qatar: The MICHELIN Guide today unveils its 2026 hotel selection, now available across the MICHELIN Guide's platforms, where travelers can explore the...",
-    "thumbnail": "https://thepeninsulaqatar.com/get/image/20260921_1790012826-20-thumb_small_190.jpeg?1790012826",
-    "link": "https://thepeninsulaqatar.com/article/21/09/2026/michelin-guide-unveils-25-hotel-selection-in-qatar-including-11-michelin-key-hotels",
-    "pubDate": "2026-09-21T00:00:00+00:00",
-    "scrapedAt": "2026-09-21T21:48:17.249954+00:00",
-    "source": "https://thepeninsulaqatar.com/news/search",
-    "sourceType": "media",
-    "sourceCountry": "QA",
-    "country": "Qatar",
-    "countries": [
-      "Qatar"
-    ],
-    "primaryCountry": "Qatar",
-    "isMultiCountry": false,
-    "category": "",
-    "jurisdictions": [
-      "QA"
     ],
     "matchedKeywords": [
       "guide"
@@ -659,33 +582,6 @@
     "matchedKeywords": [
       "excise tax",
       "excise",
-      "customs",
-      "zakat"
-    ]
-  },
-  {
-    "id": "5e8d3ed0dde81884",
-    "title": "ZATCA Urges Establishments to Submit VAT Returns for August 2026",
-    "description": "The Zakat, Tax and Customs Authority (ZATCA) urged business sector establishments subject to VAT, with goods and service revenues exceeding SAR 40 million",
-    "thumbnail": "https://zatca.gov.sa/ar/MediaCenter/News/PublishingImages/Press.webp",
-    "link": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Submit-WHT-Forms-for-Sep-2026.aspx",
-    "pubDate": "2026-09-21T00:00:00+00:00",
-    "scrapedAt": "2026-09-27T21:03:11.664741+00:00",
-    "source": "https://zatca.gov.sa/en/MediaCenter/News/Pages/default.aspx",
-    "sourceType": "official",
-    "sourceCountry": "SA",
-    "country": "Kingdom of Saudi Arabia",
-    "countries": [
-      "Kingdom of Saudi Arabia"
-    ],
-    "primaryCountry": "Kingdom of Saudi Arabia",
-    "isMultiCountry": false,
-    "category": "",
-    "jurisdictions": [
-      "SA"
-    ],
-    "matchedKeywords": [
-      "vat",
       "customs",
       "zakat"
     ]
