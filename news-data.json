@@ -80,31 +80,6 @@
     ]
   },
   {
-    "id": "27e2e593f0e476fb",
-    "title": "City Buzz: Your guide to the UAE's best events",
-    "description": "From indie cinema to sky-high dinners, plan your next days out in the UAE",
-    "thumbnail": "https://media.assettype.com/gulfnews/2026-09-25/cgyaqwxd/Shop-local-this-Sunday.jpg",
-    "link": "https://gulfnews.com/friday/city-buzz-your-guide-to-the-uaes-best-events-2-1.500687502",
-    "pubDate": "2026-09-25T09:02:03.437000+00:00",
-    "scrapedAt": "2026-09-25T21:14:13.579317+00:00",
-    "source": "https://gulfnews.com/",
-    "sourceType": "media",
-    "sourceCountry": "AE",
-    "country": "United Arab Emirates",
-    "countries": [
-      "United Arab Emirates"
-    ],
-    "primaryCountry": "United Arab Emirates",
-    "isMultiCountry": false,
-    "category": "Friday",
-    "jurisdictions": [
-      "AE"
-    ],
-    "matchedKeywords": [
-      "guide"
-    ]
-  },
-  {
     "id": "7ceb949e14c876c6",
     "title": "Türkiye-US trade volume projected to reach $50 bn by 2028",
     "description": "NEW YORK, 26th September, 2026 (WAM) – The bilateral trade volume between Türkiye and the US is expected to reach as high as $43 billion this year and expand to $50 billion by the end of 2028, the Turkish trade minister told Anadolu Agency.Omer Bolat noted that there has been a recent surge in Turkish-American economic relations, with ongoing private sector initiatives and state-sponsored trade delegations moving the two countries toward the $100 billion trade target established by the leaders of the two countries.Bolat accompanied Turkish President Recep Tayyip Erdogan to the 81st session of the UN General Assembly in New York.Speaking on the sidelines, the minister stated that the Turkish delegation held meetings on the economy, finance, foreign trade, energy, industry and the environment with both his counterparts and American business and investment communities.Bolat noted that bilateral trade between the two countries is expected to rise more than 10% per year to reach the $42-43 billion mark, based on data from the first eight months of the year.He mentioned that the US is the second-largest destination for Turkish exports and fourth-largest for total imports, while ranking second for foreign direct investment (FDI).The minister noted that some 2,300 American firms invested in Türkiye with a combined capital stock of $16.5 billion, bringing total US capital investments in the country to nearly $60 billion.Turkish firms seeking to benefit from overseas trade and investment opportunities injected nearly $14.5 billion into the US economy as well.Bolat stated that these historic investments were concentrated in manufacturing, while capital flows are increasingly targeting energy, aviation, logistics and the expanding digital economy.He noted that Erdogan chaired Türkiye’s 19th Investment Conference, organised by the Foreign Economic Relations Board (DEIK) and its Türkiye-US Business Council.Erdogan invited American finance, aviation and tech executives to expand operations in Türkiye during the event.Bolat stated that negotiations with Washington over customs tariffs imposed on April 2, 2025, are underway.",
@@ -7502,6 +7477,31 @@
       "top up tax",
       "cabinet decision",
       "pillar two"
+    ]
+  },
+  {
+    "id": "a07fd28ed990e747",
+    "title": "UAE President establishes Abu Dhabi Urban Planning Council under Sheikh Khaled to guide urban development, land use",
+    "description": "UAE President His Highness Sheikh Mohamed bin Zayed Al Nahyan, in his capacity as Ruler of Abu Dhabi, has issued an Emiri decree establishing the Abu Dhabi Urban Planning Council, chaired by His Highness Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi and Chairman of the Abu Dhabi Executive Council. […]",
+    "thumbnail": "https://economymiddleeast.com/wp-content/uploads/2026/12/Abu-Dhabi-Urban-Planning-Council.jpg",
+    "link": "https://economymiddleeast.com/news/uae-president-establishes-abu-dhabi-urban-planning-council-under-sheikh-khaled-to-guide-urban-development-land-use/",
+    "pubDate": "2026-12-24T08:33:00+00:00",
+    "scrapedAt": "2026-12-24T22:35:10.997865+00:00",
+    "source": "https://economymiddleeast.com/latest-news/",
+    "sourceType": "media",
+    "sourceCountry": "AE",
+    "country": "United Arab Emirates",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "primaryCountry": "United Arab Emirates",
+    "isMultiCountry": false,
+    "category": "business, economy, Sheikh Khaled bin Mohamed bin Zayed Al Nahyan",
+    "jurisdictions": [
+      "AE"
+    ],
+    "matchedKeywords": [
+      "guide"
     ]
   }
 ]
